@@ -6,6 +6,19 @@ An Android app that turns a tablet's own GNSS receiver into a live 3D view of th
 
 *Demo rendering from simulated satellite data at Kennedy Space Center, at the Galaxy Tab S11's 2560 × 1600 resolution.*
 
+## Screenshots
+
+All screenshots use simulated receiver data at Kennedy Space Center.
+
+| | |
+|---|---|
+| ![Globe tab: lines from the receiver to 45 satellites, orbits, info box and 2D map](docs/screenshots/screenshot-globe.jpg) | ![Time slider moved 3 hours ahead: predicted satellite positions drawn dashed](docs/screenshots/screenshot-timeline.jpg) |
+| **Globe** — lines to every satellite in view (bold = used in the fix), orbits, per-constellation counts and the 2D map with ground speed. | **Time slider** — slide back to see what the receiver recorded, or ahead (here +3 h) for predicted positions, drawn dashed. |
+| ![Layers panel with map, weather, warnings, aviation and lighting sections](docs/screenshots/screenshot-layers.jpg) | ![Sky plot of satellite azimuth and elevation](docs/screenshots/screenshot-sky.jpg) |
+| **Layers** — map imagery and terrain, weather, warnings, TFRs and special use airspace, day/night shading. | **Sky** — azimuth/elevation plot from the receiver; filled = used in the fix, ringed = multiple signals. |
+| ![Signal strength bars for every satellite](docs/screenshots/screenshot-signals.jpg) | ![Satellites table with names, blocks, launch dates and orbit source](docs/screenshots/screenshot-satellites.jpg) |
+| **Signals** — C/N0 for every signal; GPS III satellites show L1 C/A and L1C side by side. | **Satellites** — PRN, SVN, name, block, launch date, status, bands and the orbit data decoded from the receiver. |
+
 ## Features
 
 - **3D globe (Cesium, offline)** — your position and a straight line to every satellite in view, coloured by constellation. Bold = used in the fix; solid line = computed orbit; dashed = direction only. **GPS III satellites are gold.**
